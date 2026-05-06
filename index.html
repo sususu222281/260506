@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant">
+
+<head>
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+        <title>L'ÉLÉGANCE | 高端時尚電商</title>
+        <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700&amp;family=Inter:wght@400;500&amp;display=swap"
+                rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+                rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+                rel="stylesheet" />
+        <script id="tailwind-config">
+                tailwind.config = {
+                        darkMode: "class",
+                        theme: {
+                                extend: {
+                                        "colors": {
+                                                "on-secondary-container": "#62635f",
+                                                "outline": "#747878",
+                                                "on-tertiary-container": "#8a978b",
+                                                "on-tertiary-fixed-variant": "#3d4a40",
+                                                "primary-container": "#2c2c2c",
+                                                "secondary-container": "#e0e0db",
+                                                "on-primary-fixed-variant": "#474747",
+                                                "tertiary": "#0f1a12",
+                                                "primary-fixed": "#e4e2e1",
+                                                "surface-container-low": "#f7f3f2",
+                                                "surface-container-lowest": "#ffffff",
+                                                "on-tertiary-fixed": "#131e16",
+                                                "tertiary-fixed-dim": "#bccabd",
+                                                "on-secondary-fixed": "#1a1c19",
+                                                "inverse-on-surface": "#f4f0ef",
+                                                "on-secondary-fixed-variant": "#454744",
+                                                "on-primary": "#ffffff",
+                                                "primary": "#171818",
+                                                "on-primary-container": "#949393",
+                                                "background": "#fdf8f8",
+                                                "on-error-container": "#93000a",
+                                                "inverse-primary": "#c8c6c5",
+                                                "secondary-fixed-dim": "#c6c7c2",
+                                                "on-tertiary": "#ffffff",
+                                                "outline-variant": "#c4c7c7",
+                                                "tertiary-fixed": "#d8e6d9",
+                                                "surface-container-high": "#ebe7e7",
+                                                "secondary": "#5d5f5b",
+                                                "surface-container-highest": "#e5e2e1",
+                                                "surface-dim": "#ddd9d8",
+                                                "primary-fixed-dim": "#c8c6c5",
+                                                "surface-container": "#f1edec",
+                                                "tertiary-container": "#232f26",
+                                                "secondary-fixed": "#e3e3de",
+                                                "on-secondary": "#ffffff",
+                                                "on-surface-variant": "#444748",
+                                                "surface-variant": "#e5e2e1",
+                                                "surface-tint": "#5f5e5e",
+                                                "error": "#ba1a1a",
+                                                "on-error": "#ffffff",
+                                                "on-surface": "#1c1b1b",
+                                                "on-primary-fixed": "#1b1c1c",
+                                                "error-container": "#ffdad6",
+                                                "inverse-surface": "#313030",
+                                                "on-background": "#1c1b1b",
+                                                "surface-bright": "#fdf8f8",
+                                                "surface": "#fdf8f8"
+                                        },
+                                        "borderRadius": {
+                                                "DEFAULT": "0.25rem",
+                                                "lg": "0.5rem",
+                                                "xl": "0.75rem",
+                                                "full": "9999px"
+                                        },
+                                        "spacing": {
+                                                "container-max": "1440px",
+                                                "stack-lg": "64px",
+                                                "stack-sm": "16px",
+                                                "gutter": "24px",
+                                                "margin-desktop": "64px",
+                                                "stack-md": "32px",
+                                                "margin-mobile": "20px",
+                                                "unit": "8px"
+                                        },
+                                        "fontFamily": {
+                                                "headline-sm": ["Noto Serif TC"],
+                                                "display-lg": ["Noto Serif TC"],
+                                                "body-lg": ["Inter"],
+                                                "body-md": ["Inter"],
+                                                "headline-md": ["Noto Serif TC"],
+                                                "label-sm": ["Inter"]
+                                        },
+                                        "fontSize": {
+                                                "headline-sm": ["24px", { "lineHeight": "1.4", "fontWeight": "400" }],
+                                                "display-lg": ["48px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                                                "body-lg": ["18px", { "lineHeight": "1.8", "fontWeight": "400" }],
+                                                "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                                                "headline-md": ["32px", { "lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "400" }],
+                                                "label-sm": ["12px", { "lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "500" }]
+                                        }
+                                },
+                        },
+                }
+        </script>
+        <style>
+                .material-symbols-outlined {
+                        font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+                        vertical-align: middle;
+                }
+
+                .hide-scrollbar::-webkit-scrollbar {
+                        display: none;
+                }
+
+                .hide-scrollbar {
+                        -ms-overflow-style: none;
+                        scrollbar-width: none;
+                }
+        </style>
+        <style>
+                body {
+                        min-height: max(884px, 100dvh);
+                }
+        </style>
+</head>
+
+<body class="bg-background text-on-surface font-body-md antialiased">
+        <!-- TopAppBar -->
+        <header
+                class="sticky top-0 z-50 bg-surface/90 dark:bg-surface-dim/90 backdrop-blur-md border-b-[0.5px] border-outline-variant/30">
+                <div
+                        class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-gutter max-w-container-max mx-auto">
+                        <div
+                                class="flex items-center gap-stack-sm cursor-pointer active:scale-95 transition-transform text-primary">
+                                <span class="material-symbols-outlined" data-icon="menu">menu</span>
+                        </div>
+                        <div class="text-headline-md font-headline-md tracking-[0.2em] text-primary select-none">
+                                L'ÉLÉGANCE</div>
+                        <div class="flex items-center gap-stack-sm text-primary">
+                                <div
+                                        class="hidden md:flex gap-gutter mr-stack-md text-label-sm uppercase tracking-widest">
+                                        <a class="text-primary border-b border-primary pb-1" href="index.html">HOME</a>
+                                        <a class="text-secondary hover:text-primary transition-colors"
+                                                href="list.html">COLLECTIONS</a>
+                                        <a class="text-secondary hover:text-primary transition-colors"
+                                                href="list.html">BOUTIQUE</a>
+                                </div>
+                                <span class="material-symbols-outlined cursor-pointer active:scale-95 transition-transform"
+                                        data-icon="shopping_bag">shopping_bag</span>
+                        </div>
+                </div>
+        </header>
+        <main>
+                <!-- Hero Section -->
+                <section class="relative h-[795px] w-full overflow-hidden">
+                        <div class="absolute inset-0 bg-primary/20 z-10"></div>
+                        <img alt="2024 春夏系列" class="w-full h-full object-cover object-center"
+                                data-alt="A cinematic and high-fashion portrait of a woman wearing a flowing, minimalist silk cream-colored dress against a soft beige architectural backdrop. The lighting is ethereal and natural, capturing the fine textures of the fabric as it catches the wind. The color palette is composed of monochromatic neutrals, perfectly embodying a sophisticated and modern light-mode luxury aesthetic. The mood is serene, elegant, and timelessly minimalist."
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlGLuTjoFqT9fVwRMOdu2ByqwQGn3d4zV5xDeEN4Dvz0cBYz_szjES2HDrR6rTf9bWU2eGwYEHBRixZdRaCt0ahWrxwBqthWPoUKQLk9eN0p1TjopKVDeUhYLanTEGdqsEof-DmCSa0kbIkVPMp6SfmkU3w89VyWX7wh-7XIt4xphIG_fmaK-U3VUnoivAU-9DAmAHwtGfwsM9SN7wG7xi9ey5Vau2gIS7oIumOzxTG4YvBf5E5s9tGPhren4YDTjbE2U8Cxhd_tE" />
+                        <div
+                                class="absolute inset-0 z-20 flex flex-col items-center justify-center text-center px-margin-mobile">
+                                <h1 class="text-display-lg font-display-lg text-on-primary mb-stack-sm drop-shadow-sm">
+                                        2024 春夏系列：流動的優雅</h1>
+                                <p class="text-body-lg font-body-lg text-on-primary/90 mb-stack-lg max-w-2xl">
+                                        探索定義當代極簡美學的剪裁與質地。</p>
+                                <a href="list.html"
+                                        class="bg-primary text-on-primary px-stack-lg py-4 text-label-sm tracking-[0.2em] hover:bg-transparent hover:text-on-primary border border-primary transition-all duration-500 cursor-pointer active:scale-95 inline-block">
+                                        立即選購
+                                </a>
+                        </div>
+                </section>
+                <!-- New Arrivals -->
+                <section class="py-stack-lg max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+                        <div class="flex justify-between items-end mb-stack-md">
+                                <h2 class="text-headline-md font-headline-md text-primary">新品上市</h2>
+                                <a class="text-label-sm text-secondary hover:text-primary transition-colors border-b border-outline-variant pb-1"
+                                        href="list.html">查看全部</a>
+                        </div>
+                        <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter">
+                                <!-- Item 1 -->
+                                <a href="detail.html" class="group cursor-pointer">
+                                        <div class="aspect-[3/4] overflow-hidden mb-4 bg-surface-container-low">
+                                                <img alt="法式絲滑緞面襯衫"
+                                                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                                                        data-alt="A high-end product shot of a French-style ivory silk satin blouse hanging gracefully on a minimalist matte black hanger. The soft, shimmering texture of the silk is highlighted by diffused studio lighting that creates gentle highlights and shadows. The background is a clean, off-white gallery wall. The aesthetic is extremely polished, minimalist, and exudes a sense of premium craftsmanship and quiet luxury."
+                                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNZ7wfPAWKqnqDp69gXfZXq-VlFxy1lTAM5HKZnBFTahol33FDtpyCuOkxXRzcU1Jy-qDzy6ktnQx1lcKvwkWv0cdjmLZx3yqFuABi7BTRVTrwAOghg8mlfMOjbA4sJvBAbWIO1cYXcOitQDoOi5GhRbU97lym-hym-_USLfGKEYXeAxAV10P_LV-96uEMVinsBhKzBTU7OX5Y9xK2Fht_TpBHreNwU8C5KPVUujdXV_cp7XPP1PCypuaT9UVlmIRlhPBmxAqlMXs" />
+                                        </div>
+                                        <h3 class="text-body-md font-body-md text-on-surface">法式絲滑緞面襯衫</h3>
+                                        <p class="text-label-sm text-secondary mt-1">NT$ 2,880</p>
+                        </div>
+                        <!-- Item 2 -->
+                        <a href="detail.html" class="group cursor-pointer">
+                                <div class="aspect-[3/4] overflow-hidden mb-4 bg-surface-container-low">
+                                        <img alt="手工羊毛廓形西裝外套"
+                                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                                                data-alt="A professional studio photograph of a structured charcoal grey wool oversized blazer laid flat against a soft linen background. The intricate weave of the high-quality wool is visible in the soft, natural directional lighting. The composition is balanced and minimalist, emphasizing the precise tailoring and silhouettes of the garment. The color palette is understated and sophisticated, reflecting a modern premium fashion brand identity."
+                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMtsWn0xh3XqI6tZRXXFdpD7MkDnuLDzZvUouKKDB-eOhA93ADCBqRHdT-f_FnWfsqeINCN45MvwLdFVuaEv18CreNb6lltNxXKYO3cIIBA2nm7pgN1pwcOFpC8vH1Pcp2mJwGw9PZFgzu8tnwBKDJz2X2OBTeSWvK5HUROauB6TqN3dOYMB1yyU4mJWQXq3b5Ac0KmzvbNAjoz7yeU2OXgv3dVmn6IUIjbz3luXuEn5Svh-fPynos6KAEAcw88JSThaXASaETuE8" />
+                                </div>
+                                <h3 class="text-body-md font-body-md text-on-surface">手工羊毛廓形西裝外套</h3>
+                                <p class="text-label-sm text-secondary mt-1">NT$ 8,500</p>
+                                </div>
+                                <!-- Item 3 -->
+                                <a href="detail.html" class="group cursor-pointer">
+                                        <div class="aspect-[3/4] overflow-hidden mb-4 bg-surface-container-low">
+                                                <img alt="極簡亞麻寬鬆長褲"
+                                                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                                                        data-alt="Close-up detail of high-quality light oatmeal linen trousers, showing the natural fiber texture and expert stitching. The pants are styled in a minimalist setting with soft, warm morning light casting long, gentle shadows. The overall aesthetic is one of breathability and comfort combined with high-end style. The background remains neutral and uncluttered to maintain focus on the textile quality."
+                                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGAluaPwzhXJ9_MAETmBjalNgHm0xbde5ucCx_bFjZUN0IWJFp43u-AS-wYeYR3U3n-cqx1982uH82mpzuT_wCyGN2oIFWUo8b6XWaKQD_jJahBlAreQtfMng58EIFmyabbd-fPhetDxFcR0mFMFgpCYKBNMD3pVpOR3jGB2lAJBS9cqiwpAkxkWHZ6DJmzmqIvWBMyU5rrO5txXoHh4g7LM51oSETxWVNgT47T9fa5_Ia7tOMnkuUfCbvPC_pk0pJaTRTW2p4fW0" />
+                                        </div>
+                                        <h3 class="text-body-md font-body-md text-on-surface">極簡亞麻寬鬆長褲</h3>
+                                        <p class="text-label-sm text-secondary mt-1">NT$ 3,200</p>
+                                        </div>
+                                        <!-- Item 4 -->
+                                        <a href="detail.html" class="group cursor-pointer">
+                                                <div class="aspect-[3/4] overflow-hidden mb-4 bg-surface-container-low">
+                                                        <img alt="真皮編織手提包"
+                                                                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                                                                data-alt="A luxury leather handbag featuring an intricate hand-woven pattern in a deep forest green shade, placed on a marble plinth in a high-end minimalist boutique. Subtle spotlights emphasize the supple texture and craftsmanship of the premium leather. The scene is shot with a shallow depth of field, highlighting the accessory against a blurred, elegant interior background. The atmosphere is sophisticated and quiet."
+                                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuATUTvvz4uI_ZLQDpr34H3f1JnMHbBaWOiyP4E30LUHmXDIHqbCLgOQLQsne6AOya0fz9p8W4m6rDLaJMT_fbGE4ANwftqa8WiXvrtqh0SYCF4j9z93KvNSpfIaMN53w9Qj5-Psspc75dyivsmyaSx8l2juZIZSNqPU3eK7zHEyKUo0KN13i3Me7ZSLEAvwL66rZ1GYIW8w99-zqhBqVtJPRNvAR5WuifckHjNan8QFo6PbjE6FtdWK58NMtKmZ8e8gUnql3fTkR4M" />
+                                                </div>
+                                                <h3 class="text-body-md font-body-md text-on-surface">真皮編織手提包</h3>
+                                                <p class="text-label-sm text-secondary mt-1">NT$ 12,800</p>
+                                                </div>
+                                                </div>
+                </section>
+                <!-- Featured Categories -->
+                <section class="py-stack-lg bg-surface-container-low">
+                        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+                                <h2 class="text-headline-md font-headline-md text-primary mb-stack-md text-center">精選分類
+                                </h2>
+                                <div class="grid grid-cols-1 md:grid-cols-4 gap-stack-sm h-auto md:h-[600px]">
+                                        <a href="list.html"
+                                                class="md:col-span-2 relative group overflow-hidden cursor-pointer h-[400px] md:h-full">
+                                                <img alt="女裝系列"
+                                                        class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
+                                                        data-alt="A striking editorial fashion shot of a female model wearing high-end minimalist apparel in a stark, modern concrete architecture setting. The lighting is high-contrast, creating sharp geometric shadows that complement the garment's clean lines. The palette is dominated by blacks, whites, and greys, embodying a very modern and artistic luxury aesthetic. The mood is confident and avant-garde."
+                                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuATI8SRkQ-mubIOz9cz_4klJw6GGij4EgJiz7fzok_h9xyT3IViVLOEx5RXlYAvvzHlhWX68tj0Zrjk4PlFNGOE2mPIq75icO8H6FUucapTCyWVSfjB-BRwmzuv6ogu6FDXsmwj9KNWzsVBxwMf90Qssq3BpGrza87ieqNCz1bKi0ZAE_5SSo51uiCaqn7FZ1mISvCu9X24y11QXcjgt1aN1199YbEMlv9aEPhOsR2HsAY2QZpyf_WsJKNRW7vxjP5VVE1cYHjJHOw" />
+                                                <div
+                                                        class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors">
+                                                </div>
+                                                <div class="absolute inset-0 flex items-center justify-center">
+                                                        <span
+                                                                class="text-on-primary text-headline-sm font-headline-sm tracking-widest border-b border-white/50 pb-2">女裝系列</span>
+                                                </div>
+                                </div>
+                                <a href="list.html"
+                                        class="relative group overflow-hidden cursor-pointer h-[400px] md:h-full">
+                                        <img alt="男裝系列"
+                                                class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
+                                                data-alt="A sophisticated male model wearing a bespoke tailored dark suit, standing in a dimly lit library with soft warm lighting. The focus is on the impeccable fit and high-quality wool fabric of the suit. The environment is rich with deep wood tones and textures, conveying a sense of heritage and quiet confidence. The visual style is refined, modern, and very high-end."
+                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuA15RCn1yjQZA7R0jY4PITIqWQCdh3Q7s7DeC1kkjeJI9d2SGqHsBGVubEnxyZP-iMg3lHEwuBiCzUPM9tur1E2_vR3oDpt4rOBQOT_BlHhd4-5_7BM0NOk66IZVUpfUqAAYj3QH5edKAEDRhIya5qTr4FZCXNUMqcDyXJaADnvPZl6aRgppMT0pK0GXtiiL10ug4rIkGKWalTjHb7jzba1iijJqdDumQVUYqCjA6rkJyA8cknqrQvrbMlnJpe8NTV_laSIJiWFZx8" />
+                                        <div
+                                                class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors">
+                                        </div>
+                                        <div class="absolute inset-0 flex items-center justify-center">
+                                                <span
+                                                        class="text-on-primary text-headline-sm font-headline-sm tracking-widest border-b border-white/50 pb-2">男裝系列</span>
+                                        </div>
+                        </div>
+                        <div class="grid grid-rows-2 gap-stack-sm h-[600px] md:h-full">
+                                <a href="list.html" class="relative group overflow-hidden cursor-pointer">
+                                        <img alt="珠寶配飾"
+                                                class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
+                                                data-alt="Elegant close-up of fine gold jewelry featuring minimalist earrings and a delicate necklace placed on a textured stone surface. The lighting is soft and golden-hour natural light, creating warm reflections on the polished metal. The background is simple and atmospheric, highlighting the luxurious details of the accessories in a modern, clean-mode aesthetic."
+                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlZ_MTAqn_EohLBmWQlhfPZIvKYGa0WrZ7nzEstMQctoBlSAxETb3TCWAPzAHv9v78uid3TIeLyCG8fPS2o0WxLL6ZU4OisQ-_B8Cfo2oEMY8mCK_WyMAA1ZVT8porfH4uPFOBEBDJKIfYwa3cfLeYcuSIrufz8-r-Gmd6PJh8GJSduP8MgnudAj9UQVtsuOkvMullkwgdrESW1viRlicdNX3H8qZyJ6iTh0hhBAWmVq_7dxlpx8RoRYoNOfJbX4a4V9vk8i9RyrQ" />
+                                        <div
+                                                class="absolute inset-0 bg-black/10 group-hover:bg-black/30 transition-colors">
+                                        </div>
+                                        <div class="absolute inset-0 flex items-center justify-center">
+                                                <span
+                                                        class="text-on-primary text-headline-sm font-headline-sm tracking-widest border-b border-white/50 pb-2">珠寶配飾</span>
+                                        </div>
+                        </div>
+                        <a href="list.html" class="relative group overflow-hidden cursor-pointer">
+                                <img alt="鞋履工藝"
+                                        class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
+                                        data-alt="A pair of artisan-crafted leather loafers presented in a minimalist, sun-drenched studio. The rich tan color of the leather is saturated and deep, showing the fine grain and hand-stitched edges. The setting includes minimalist props like a stack of art books and a single branch, creating a curated lifestyle vibe that emphasizes quality and design."
+                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8B6gPTBTRrF7EvW-tko0NOB-sDvBQk7KlQjml9KCFfLafTyoBBkTWupA6O8ot1DdZT2mx2oaGPvrLo0OX5MrRBPqBOqQQzAQayXwMZAteT8ud_CWy1y5mAXc3DMG8tBfteWy8g0Ijd8_bD1yP2PK-7uwDIRzpEf5x4iZGtzB4yJMZGGECo9IIJAbzSIdOZlY_rSZ1g-tBNF9FyKyYct7c9qIwd42Tx8EbTI8nIZLiyGgo6k1uUOk4I10VnbC5tYLSiuThz7DqXos" />
+                                <div class="absolute inset-0 bg-black/10 group-hover:bg-black/30 transition-colors">
+                                </div>
+                                <div class="absolute inset-0 flex items-center justify-center">
+                                        <span
+                                                class="text-on-primary text-headline-sm font-headline-sm tracking-widest border-b border-white/50 pb-2">鞋履工藝</span>
+                                </div>
+                                </div>
+                                </div>
+                                </div>
+                                </div>
+                </section>
+                <!-- Brand Story -->
+                <section class="relative py-32 overflow-hidden">
+                        <div class="absolute inset-0 bg-surface-container/50 -z-10"></div>
+                        <div class="max-w-4xl mx-auto px-margin-mobile text-center">
+                                <span class="text-label-sm uppercase tracking-[0.3em] text-secondary mb-4 block">OUR
+                                        PHILOSOPHY</span>
+                                <h2 class="text-headline-md font-headline-md text-primary mb-stack-md">匠心傳承，定義品味</h2>
+                                <p class="text-body-lg font-body-lg text-secondary leading-relaxed">
+                                        L'ÉLÉGANCE 誕生於對極致工藝的追求。我們相信衣物不僅是裝飾，更是內在精神的延伸。每一件單品都經過精心挑選與打磨，旨在為您的日常生活注入不凡的藝術感。
+                                </p>
+                                <div class="mt-stack-lg flex justify-center">
+                                        <div class="w-16 h-[0.5px] bg-outline"></div>
+                                </div>
+                        </div>
+                </section>
+                <!-- Social Wall -->
+                <section class="py-stack-lg max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+                        <div class="text-center mb-stack-md">
+                                <h2 class="text-label-sm font-label-sm tracking-[0.4em] text-primary">L'ÉLÉGANCE ON
+                                        INSTAGRAM</h2>
+                        </div>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                                <div class="aspect-square overflow-hidden bg-surface-variant">
+                                        <img alt="Social 1"
+                                                class="w-full h-full object-cover hover:opacity-80 transition-opacity"
+                                                data-alt="A lifestyle photo of a stylish person walking down a clean city street, wearing an oversized beige trench coat and wide-leg trousers from the brand. The photo has a grainy, film-like aesthetic with soft morning light. The mood is candid, urban, and effortlessly chic, representing the brand's presence in daily high-end fashion life."
+                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBf_FBddShGCR7xGG7UCfuM7uOYnX39VM45fFtmDC4FCuLci593c8qjjyoitWAYCrlyUQ8L0WA9Ij1e5X8DLet62JVyrVpKdaWQPZYlGNl-fV8C5U4lFt4FVHBlwgtU5yWfyHu9t8WmeKjDVA68eugZxKOkV78N1KGd_5kiS9N4kNru_Jx7ZvesgnWVAHFEdAUP1wYOMIB5vipuux0Px7air-l7mbSDM7GtdI8uzcCTkzdyOGplbzNGSY8gIlkQs1vGvtGaS-856O4" />
+                                </div>
+                                <div class="aspect-square overflow-hidden bg-surface-variant">
+                                        <img alt="Social 2"
+                                                class="w-full h-full object-cover hover:opacity-80 transition-opacity"
+                                                data-alt="A close-up aesthetic shot of a glass of wine and an elegant leather clutch bag on a marble cafe table. The scene is shot in a bright, airy European-style outdoor terrace with soft shadows from nearby trees. The overall feeling is one of luxury, leisure, and sophisticated living, using a palette of creams, golds, and muted greens."
+                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNGEFNTUSV_QAEc-V8UNgAbWjukX5Hr7PS93A9z5uRWqdaFTk7od0GwdvieYTpAr_q1kqsPjk4H7Iybq3ud199d9cfMUZt4BeMnSOt9Nz5THqDdRsplxxWeX1bqOY1xmx6_Lz1ZBu_ejC7ZZaCor4krKX7VB7AOU5keTHcDsBIrskJGzlG6aiwVG7ts7ZSVZfyU5UTz5qp902gWuQaW8l-or0H4SEq4AI43Mr-Ch-d8NwWMTrnBMyW-7cD6nrDDCc3oNpbb_IE5C8" />
+                                </div>
+                                <div class="aspect-square overflow-hidden bg-surface-variant">
+                                        <img alt="Social 3"
+                                                class="w-full h-full object-cover hover:opacity-80 transition-opacity"
+                                                data-alt="A minimalist fashion portrait of a person leaning against a white wall, highlighting the clean silhouette of a black tailored dress. The composition is simple and balanced, focusing on the play of light and shadow on the garment's texture. The mood is serene and artistic, reflecting the brand's core values of quiet elegance and modern minimalism."
+                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1zU5Sf7mVqw6lEa1OBG27Sui3ibS_C02eEnAlsxYnL691LrvSeEridHFkMejmI_Ol7mCf6oVmCaKXAkrhYaBln4Af1yFd72qAQX4hzJHNmZ0BXTuOpMKwa4LQ5MgvcvjJ2RqZshRKwg-6rBgzi3LXXr7JC4AsEmgTMHpv18qDZ2pOtXrBBLBO-0n59YYDd1QulsPAIO4DUuV47OXxybOwclV7DqoALTlAqRLQi2XDkxTuEaYsMMYA6sSL1Vm8duOqGvv0HD6Uar8" />
+                                </div>
+                                <div class="aspect-square overflow-hidden bg-surface-variant">
+                                        <img alt="Social 4"
+                                                class="w-full h-full object-cover hover:opacity-80 transition-opacity"
+                                                data-alt="An interior shot of a modern, minimalist apartment showing a curated wardrobe rail with neutral-toned high-fashion garments. Sunlight streams through a large window, creating a warm and inviting atmosphere. The scene emphasizes a lifestyle of quality over quantity and the beauty of a well-curated personal collection of premium clothing."
+                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAH-i-QT-pAJVzArItNeqfFG5pOOVZan36TSdrflLlSRiVu_6K17xK02cu3ilvhTgdYNWsZpGM01D6A6U1TXI3kmHCh5ouK2w4Q1pCv-if1Lejtg02eFagmab6R78el8EZkUy4Myj2D1_xAiC_klGDon0SZORPuwBwLQEWfQMiThMHOiMDuoWfBOU1o8-z7jn7V3KqMnWYqL7Uwk29Fj8Qt4RtSzsdNg94TLEHyCBHGoUZtdsPc-cp3M6tCiFjOKWX3WxihAYNWwio" />
+                                </div>
+                        </div>
+                </section>
+        </main>
+        <!-- Footer -->
+        <footer
+                class="bg-surface-container-low dark:bg-surface-container-highest border-t-[0.5px] border-outline-variant">
+                <div
+                        class="grid grid-cols-1 md:grid-cols-12 gap-stack-md px-margin-mobile md:px-margin-desktop py-stack-lg max-w-container-max mx-auto">
+                        <div class="md:col-span-4">
+                                <div class="text-headline-sm font-headline-sm tracking-widest text-primary mb-stack-sm">
+                                        L'ÉLÉGANCE</div>
+                                <p class="text-body-md text-secondary max-w-xs mb-stack-md">訂閱我們的通訊，優先獲取最新系列資訊與專屬禮遇。</p>
+                                <div
+                                        class="flex border-b border-outline max-w-sm focus-within:border-primary transition-colors">
+                                        <input class="bg-transparent border-none focus:ring-0 w-full py-2 text-body-md"
+                                                placeholder="您的電子郵件" type="email" />
+                                        <button
+                                                class="text-label-sm uppercase tracking-widest text-primary px-4">訂閱</button>
+                                </div>
+                        </div>
+                        <div class="md:col-span-2 space-y-4">
+                                <h4 class="text-label-sm font-label-sm text-primary uppercase tracking-widest">探索</h4>
+                                <ul class="text-secondary space-y-2">
+                                        <li><a class="hover:text-primary transition-all duration-300" href="#">最新上架</a>
+                                        </li>
+                                        <li><a class="hover:text-primary transition-all duration-300" href="#">品牌故事</a>
+                                        </li>
+                                        <li><a class="hover:text-primary transition-all duration-300" href="#">系列總覽</a>
+                                        </li>
+                                </ul>
+                        </div>
+                        <div class="md:col-span-2 space-y-4">
+                                <h4 class="text-label-sm font-label-sm text-primary uppercase tracking-widest">服務</h4>
+                                <ul class="text-secondary space-y-2">
+                                        <li><a class="hover:text-primary transition-all duration-300" href="#">配送政策</a>
+                                        </li>
+                                        <li><a class="hover:text-primary transition-all duration-300" href="#">退換貨須知</a>
+                                        </li>
+                                        <li><a class="hover:text-primary transition-all duration-300" href="#">隱私權保護</a>
+                                        </li>
+                                </ul>
+                        </div>
+                        <div class="md:col-span-4 space-y-4">
+                                <h4 class="text-label-sm font-label-sm text-primary uppercase tracking-widest">社群連結</h4>
+                                <div class="flex gap-stack-sm text-secondary">
+                                        <a class="hover:text-primary transition-all duration-300" href="#">INSTAGRAM</a>
+                                        <a class="hover:text-primary transition-all duration-300" href="#">FACEBOOK</a>
+                                        <a class="hover:text-primary transition-all duration-300" href="#">PINTEREST</a>
+                                </div>
+                        </div>
+                        <div
+                                class="md:col-span-12 pt-stack-md mt-stack-md border-t border-outline-variant/30 flex flex-col md:flex-row justify-between items-center gap-4">
+                                <p class="text-label-sm text-secondary">© 2024 L'ÉLÉGANCE 官方旗艦店. All Rights Reserved.
+                                </p>
+                                <div class="flex gap-gutter">
+                                        <span class="material-symbols-outlined text-secondary hover:text-primary cursor-pointer"
+                                                data-icon="language">language</span>
+                                        <span class="text-label-sm text-secondary">繁體中文 (TW)</span>
+                                </div>
+                        </div>
+                </div>
+        </footer>
+</body>
+
+</html>
